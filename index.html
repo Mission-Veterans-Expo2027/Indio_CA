@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mission Veterans Expo 2027 · Event Schedule</title>
+<meta name="description" content="Public event schedule for the Mission Veterans Expo, Saturday, March 13, 2027, 9:00 AM - 2:00 PM, Riverside County Fairgrounds, Fullenwider Auditorium, Indio, CA.">
+<style>
+  :root{
+    --navy:#0B1F3F; --navy-2:#1B3566; --red:#B22234; --gold:#C9A227;
+    --cream:#FBF7EA; --paper:#FFFDF7; --ink:#1A2233; --muted:#5A6375; --line:#E4DCC3;
+    --display: Georgia, "Times New Roman", serif;
+    --body: Calibri, Carlito, "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.45;font-size:17px}
+  .stripes{height:6px;background:linear-gradient(var(--red) 0 33%, var(--paper) 33% 66%, var(--gold) 66% 100%)}
+  header.band{background:var(--navy);color:#fff;text-align:center;padding:10px 16px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+  header.band .stars{color:var(--gold);letter-spacing:.3em;margin-left:6px}
+
+  nav.tabs{display:flex;justify-content:center;gap:6px;background:var(--navy-2);padding:8px 12px;border-bottom:2px solid var(--gold);position:sticky;top:0;z-index:20}
+  nav.tabs a{color:#fff;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:7px 12px;border-radius:4px;border:1px solid transparent;transition:background .15s}
+  nav.tabs a:hover{background:rgba(255,255,255,.12)}
+  nav.tabs a.active{background:var(--red);border-color:var(--gold)}
+
+  main{max-width:680px;margin:0 auto;padding:22px 18px 40px}
+  .logo{display:block;width:min(340px,82%);height:auto;margin:6px auto 4px}
+  .tag{text-align:center;font-family:var(--display);color:var(--navy);font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);padding:7px 0;margin:10px 0 18px}
+  .date{background:var(--red);color:#fff;text-align:center;border-radius:6px;padding:14px 12px;box-shadow:inset 0 0 0 2px rgba(201,162,39,.6)}
+  .date h1{font-family:var(--display);font-size:clamp(24px,6.4vw,34px);line-height:1.1}
+  .date p{font-family:var(--display);font-weight:700;font-size:clamp(18px,4.6vw,22px);margin-top:4px}
+  .venue{text-align:center;margin:14px 0 6px;color:var(--navy)}
+  .venue strong{display:block;font-family:var(--display);font-size:20px}
+  .venue span{font-size:16px;color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 26px}
+  .chip{background:var(--paper);border:1px solid var(--line);color:var(--red);font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.05em;padding:6px 12px;border-radius:999px}
+  h2{font-family:var(--display);color:#fff;background:var(--navy);font-size:19px;letter-spacing:.04em;padding:10px 14px;border-left:6px solid var(--red);border-radius:4px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  h2 small{font-family:var(--body);color:var(--gold);font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+  .allday{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:4px;padding:12px 14px;margin:14px 0 8px;font-size:16px}
+  .allday b{color:var(--navy)}
+  ol.timeline{list-style:none;position:relative;margin:8px 0 0;padding:6px 0 0}
+  ol.timeline::before{content:"";position:absolute;left:94px;top:14px;bottom:14px;width:2px;background:var(--line)}
+  .item{position:relative;display:grid;grid-template-columns:82px 1fr;gap:36px;padding:12px 0}
+  .item time{font-weight:700;color:var(--navy);font-size:16px;text-align:right;padding-top:2px;line-height:1.2}
+  .item::after{content:"";position:absolute;left:88px;top:18px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--navy)}
+  .item.key::after{border-color:var(--red);background:var(--red)}
+  .item h3{font-family:var(--display);color:var(--navy);font-size:19px;line-height:1.2}
+  .item p{color:var(--muted);font-size:16px;margin-top:3px}
+  .item.now{background:#FFF6C8;border-radius:6px;margin:0 -10px;padding:12px 10px}
+  .item.now::after{left:98px;border-color:var(--gold);background:var(--gold);box-shadow:0 0 0 5px rgba(201,162,39,.25)}
+  .item.past{opacity:.55}
+  .nowtag{display:inline-block;background:var(--red);color:#fff;font-family:var(--body);font-size:11px;font-weight:700;letter-spacing:.1em;padding:2px 7px;border-radius:3px;vertical-align:middle;margin-left:6px}
+  .note{font-size:14px;color:var(--muted);text-align:center;margin:18px 0 0}
+  .bring{margin-top:26px;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+  .bring h4{font-family:var(--display);color:var(--red);font-size:16px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+  footer{background:var(--navy);color:#fff;text-align:center;padding:16px;font-family:var(--display);font-style:italic;font-size:16px}
+  footer .stars{color:var(--gold);font-style:normal;letter-spacing:.25em}
+  a.mapnote{display:inline-flex;align-items:center;gap:5px;margin-top:6px;font-size:13px;font-weight:700;color:var(--red);background:#FBEAEC;border-radius:3px;padding:3px 9px;letter-spacing:.02em;text-decoration:none}
+  a.mapnote:hover{background:#f5d5da}
+  a.mapnote svg{width:12px;height:12px;flex:none}
+  @media (max-width:420px){
+    body{font-size:16px}
+    ol.timeline::before{left:78px}
+    .item{grid-template-columns:68px 1fr;gap:32px}
+    .item::after{left:72px}
+    .item.now::after{left:82px}
+    .item time{font-size:15px}
+    .item h3{font-size:18px}
+  }
+</style>
+</head>
+<body>
+  <div class="stripes"></div>
+  <header class="band">Event Schedule <span class="stars">★★★</span></header>
+  <nav class="tabs" aria-label="Expo navigation">
+    <a href="./" class="active">Schedule</a>
+    <a href="./interior/">Interior Map</a>
+    <a href="./parking/">Parking Map</a>
+  </nav>
+  <main>
+    <img class="logo" src="./logo.png" alt="Mission Veterans Expo logo" width="703" height="270">
+    <div class="tag">Honoring Service. Connecting Families.</div>
+
+    <section class="date" aria-label="Date and hours">
+      <h1>Saturday, March 13, 2027</h1>
+      <p>9:00 AM – 2:00 PM</p>
+    </section>
+
+    <div class="venue">
+      <strong>Riverside County Fairgrounds</strong>
+      <span>Fullenwider Auditorium • Indio, CA</span><br>
+      <a class="mapnote" href="./parking/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>View Parking Map</a>
+    </div>
+
+    <div class="chips" aria-label="Highlights">
+      <span class="chip">Free Admission</span>
+      <span class="chip">Free Lunch</span>
+      <span class="chip">Family Friendly</span>
+    </div>
+
+    <h2>Today's Program <small>Times approximate</small></h2>
+
+    <div class="allday"><b>Open all day, 9:00 AM – 2:00 PM:</b> exhibitor booths, veteran resources and services, and the Gallery of Heroes.<br>
+      <a class="mapnote" href="./interior/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>View Interior Map</a>
+    </div>
+
+    <ol class="timeline" id="timeline">
+      <li class="item key" data-start="09:00" data-end="09:30">
+        <time>9:00 AM</time>
+        <div><h3>Doors Open &amp; Opening Ceremony</h3><p>Flag raising, color guard, national anthem and welcome.</p>
+          <a class="mapnote" href="./interior/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>View Interior Map</a>
+        </div>
+      </li>
+      <li class="item key" data-start="09:30" data-end="10:20">
+        <time>9:30 AM</time>
+        <div><h3>Honoring Our Veterans</h3><p>VIP welcome, honoree recognition and awards presentation.</p></div>
+      </li>
+      <li class="item" data-start="10:20" data-end="11:30">
+        <time>10:20 AM</time>
+        <div><h3>Explore the Expo</h3><p>Visit booths for education, employment, recreation, support and care.</p>
+          <a class="mapnote" href="./interior/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>View Interior Map</a>
+        </div>
+      </li>
+      <li class="item key" data-start="11:30" data-end="13:00">
+        <time>11:30 AM</time>
+        <div><h3>Free Lunch</h3><p>Served until 1:00 PM.</p>
+          <a class="mapnote" href="./interior/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>View Interior Map</a>
+        </div>
+      </li>
+      <li class="item" data-start="13:00" data-end="13:45">
+        <time>1:00 PM</time>
+        <div><h3>Final Hour of Services</h3><p>Last chance to connect with exhibitors and get assistance.</p></div>
+      </li>
+      <li class="item key" data-start="13:45" data-end="14:00">
+        <time>1:45 PM</time>
+        <div><h3>Closing &amp; Thank You</h3><p>Expo closes at 2:00 PM.</p></div>
+      </li>
+    </ol>
+
+    <p class="note">Schedule is subject to change. Check back here on event day.</p>
+
+    <div class="bring">
+      <h4>What to Bring</h4>
+      <p>Photo ID, DD-214 and VA benefit documents for claims assistance.</p>
+    </div>
+
+    <p class="note">Veterans, military families and community members are welcome. This event may be photographed or recorded.</p>
+  </main>
+  <footer><span class="stars">★★★</span> Hosted by Mission Veteran <span class="stars">★★★</span></footer>
+
+<script>
+  (function(){
+    try{
+      var parts = new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+      var g = function(t){return (parts.find(function(p){return p.type===t})||{}).value};
+      if (g('year')+'-'+g('month')+'-'+g('day') !== '2027-03-13') return;
+      var now = (+g('hour'))*60 + (+g('minute'));
+      var toMin = function(s){var a=s.split(':');return a[0]*60+ +a[1]};
+      document.querySelectorAll('#timeline .item').forEach(function(li){
+        var s=toMin(li.dataset.start), e=toMin(li.dataset.end);
+        if (now>=e) li.classList.add('past');
+        else if (now>=s){ li.classList.add('now'); li.querySelector('h3').insertAdjacentHTML('beforeend','<span class="nowtag">NOW</span>'); }
+      });
+    }catch(e){}
+  })();
+</script>
+</body>
+</html>
